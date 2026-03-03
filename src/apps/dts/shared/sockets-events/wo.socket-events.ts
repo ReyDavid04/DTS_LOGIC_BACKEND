@@ -1,0 +1,1 @@
+export const DTS_SOCKETS_EVENTS = {}
