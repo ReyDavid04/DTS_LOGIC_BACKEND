@@ -4,6 +4,7 @@ import { IsArray, IsDate, IsNumber, IsOptional, IsString, Min, ValidateNested } 
 
 export class ClassificationDto {
     @ApiProperty({ example: 30, description: 'Minutos de downtime generado' })
+    @Type(() => Number)
     @IsNumber()
     downTimeGenerated: number;
 
@@ -29,6 +30,7 @@ export class CreateDownTimeDto {
 
     @ApiPropertyOptional({ example: 9 })
     @IsOptional()
+    @Type(() => Number)
     @IsNumber()
     week?: number;
 
@@ -59,31 +61,37 @@ export class CreateDownTimeDto {
 
     @ApiPropertyOptional({ example: 100 })
     @IsOptional()
+    @Type(() => Number)
     @IsNumber()
     standardOutput?: number;
 
     @ApiPropertyOptional({ example: 78 })
     @IsOptional()
+    @Type(() => Number)
     @IsNumber()
     currentOutput?: number;
 
     @ApiPropertyOptional({ example: 78 })
     @IsOptional()
+    @Type(() => Number)
     @IsNumber()
     efficiency?: number;
 
     @ApiPropertyOptional({ example: 60 })
     @IsOptional()
+    @Type(() => Number)
     @IsNumber()
     downTimeGenerated?: number;
 
     @ApiPropertyOptional({ example: 10 })
     @IsOptional()
+    @Type(() => Number)
     @IsNumber()
     downTimeUnreported?: number;
 
     @ApiPropertyOptional({ example: 50 })
     @IsOptional()
+    @Type(() => Number)
     @IsNumber()
     downTimeReported?: number;
 
